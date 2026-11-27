@@ -68,20 +68,41 @@ nav a:hover { color: var(--gold); }
 
 .hero {
     min-height: 570px;
-    padding: 100px 10%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(220px, .8fr);
+    align-items: center;
+    gap: 40px;
     background:
-    linear-gradient(90deg, rgba(12,12,14,.98), rgba(25,17,18,.83)),
-    repeating-linear-gradient(
-        135deg,
-        #242426 0px,
-        #242426 2px,
-        #19191b 2px,
-        #19191b 5px
-    );
+        linear-gradient(90deg, rgba(12,12,14,.98), rgba(25,17,18,.83)),
+        repeating-linear-gradient(
+            135deg,
+            #242426 0px,
+            #242426 2px,
+            #19191b 2px,
+            #19191b 5px
+        );
     border-bottom: 4px solid var(--red);
+}
+
+.hero-logo {
+    width: min(100%, 330px);
+    justify-self: end;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 28px rgba(0,0,0,.45));
+}
+
+@media (max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+    }
+
+    .hero-logo {
+        width: 190px;
+        justify-self: start;
+        margin-top: 25px;
+    }
 }
 
 .hero small {
@@ -224,32 +245,39 @@ footer strong { color: var(--gold); }
 <main>
 
 <div class="hero" id="home">
-    <small>UNITED STATES MARINE CORPS • ROBLOX UNIT</small>
+    <div class="hero-copy">
+        <small>UNITED STATES MARINE CORPS • ROBLOX UNIT</small>
 
-    <h1>
-        FIRST BATTALION<br>
-        <span>FIFTH MARINES</span>
-    </h1>
+        <h1>
+            FIRST BATTALION<br>
+            <span>FIFTH MARINES</span>
+        </h1>
 
-    <p>
-        Welcome to the official website of 1st Battalion,
-        5th Marines. Explore our battalion organization,
-        leadership, personnel, and community.
-    </p>
+        <p>
+            Welcome to the official website of 1st Battalion,
+            5th Marines. Explore our battalion organization,
+            leadership, personnel, and community.
+        </p>
 
-    <a href="#about" class="button">
-        EXPLORE THE BATTALION →
-    </a>
-</div>
+        <a href="#about" class="button">
+            EXPLORE THE BATTALION →
+        </a>
+    </div>
+
+    <img
+        class="hero-logo"
+        src="https://ts1.mm.bing.net/th?id=OIP.BNDzJiqPyN53m_5J90qo5AAAAA&pid=15.1"
+        alt="1st Battalion, 5th Marines insignia"
+    >
+</div>.
 
 <section id="about">
     <h2 class="section-title">ABOUT THE BATTALION</h2>
 
     <p class="section-description">
         1st Battalion, 5th Marines is a Roblox-based
-        military roleplay unit inspired by the United
-        States Marine Corps. Our community emphasizes
-        leadership, teamwork, discipline, and professionalism.
+        on the actual 1/5 Marines. We are heavily 
+        based on realism, but also enjoyment.
     </p>
 </section>
 
