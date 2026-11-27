@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,22 +7,34 @@
 <title>1st Battalion, 5th Marines</title>
 
 <style>
+:root {
+    --red: #a52a2a;
+    --gold: #d5b65b;
+    --blue: #263b67;
+    --black: #111113;
+    --panel: #1b1b1e;
+    --white: #f2f0e9;
+    --muted: #aaa9a4;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html { scroll-behavior: smooth; }
+
 body {
-    background: #111510;
-    color: #e8e8df;
+    background: var(--black);
+    color: var(--white);
     font-family: Arial, sans-serif;
 }
 
 header {
-    background: #1b211a;
-    padding: 25px 8%;
-    border-bottom: 1px solid #424b37;
+    background: #171719;
+    border-bottom: 2px solid var(--red);
+    padding: 22px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -30,81 +43,102 @@ header {
 }
 
 .logo {
-    font-size: 21px;
     font-weight: bold;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
+    font-size: 19px;
 }
 
-.logo span {
-    color: #a8ad78;
+.logo span { color: var(--gold); }
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
 }
 
 nav a {
-    color: #d1d1c8;
+    color: #d0cfca;
     text-decoration: none;
-    margin-left: 22px;
-    font-size: 13px;
+    font-size: 12px;
     text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
-nav a:hover {
-    color: #b4bd82;
-}
+nav a:hover { color: var(--gold); }
 
 .hero {
-    min-height: 520px;
+    min-height: 570px;
+    padding: 100px 10%;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 80px 10%;
-    background: linear-gradient(90deg, #111810, #283124);
-    border-bottom: 1px solid #424b37;
+    background:
+    linear-gradient(90deg, rgba(12,12,14,.98), rgba(25,17,18,.83)),
+    repeating-linear-gradient(
+        135deg,
+        #242426 0px,
+        #242426 2px,
+        #19191b 2px,
+        #19191b 5px
+    );
+    border-bottom: 4px solid var(--red);
 }
 
 .hero small {
-    color: #b2bd84;
+    color: var(--gold);
     letter-spacing: 4px;
-    margin-bottom: 20px;
+    font-weight: bold;
+    margin-bottom: 22px;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 6vw, 65px);
-    max-width: 750px;
-    margin-bottom: 20px;
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.05;
+    margin-bottom: 22px;
 }
 
+.hero h1 span { color: var(--red); }
+
 .hero p {
-    color: #b8bdb1;
-    max-width: 550px;
+    color: #c0bfba;
+    max-width: 600px;
     line-height: 1.8;
 }
 
 .button {
     display: inline-block;
-    background: #7b8757;
-    color: white;
-    padding: 14px 25px;
-    text-decoration: none;
-    margin-top: 30px;
     width: fit-content;
-    font-size: 13px;
+    margin-top: 30px;
+    padding: 15px 25px;
+    background: var(--red);
+    border: 1px solid #c44b4b;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
     font-weight: bold;
     letter-spacing: 1px;
 }
 
+.button:hover {
+    background: #7e2020;
+}
+
 section {
-    padding: 75px 10%;
+    padding: 80px 10%;
+    border-bottom: 1px solid #303033;
 }
 
 .section-title {
-    font-size: 27px;
+    font-size: 29px;
     margin-bottom: 15px;
+    border-left: 4px solid var(--red);
+    padding-left: 15px;
 }
 
 .section-description {
-    color: #aeb3a7;
-    line-height: 1.8;
-    max-width: 650px;
+    color: var(--muted);
+    max-width: 700px;
+    line-height: 1.9;
 }
 
 .cards {
@@ -115,50 +149,58 @@ section {
 }
 
 .card {
-    background: #1d241c;
-    border: 1px solid #424b37;
+    background: var(--panel);
+    border: 1px solid #38383b;
+    border-top: 3px solid var(--red);
     padding: 30px;
-    transition: 0.2s;
+    transition: .2s;
 }
 
 .card:hover {
-    border-color: #9ba875;
-    transform: translateY(-3px);
+    transform: translateY(-4px);
+    border-top-color: var(--gold);
 }
 
 .card h3 {
-    color: #c2ca9b;
-    margin-bottom: 15px;
+    color: var(--gold);
+    margin-bottom: 14px;
+    font-size: 18px;
 }
 
 .card p {
-    color: #aeb3a7;
-    line-height: 1.7;
+    color: var(--muted);
     font-size: 14px;
+    line-height: 1.8;
 }
 
 .news {
-    background: #1b211a;
+    background: #171719;
 }
 
+.gold-text { color: var(--gold); }
+
 footer {
+    background: #101012;
+    padding: 40px 10%;
     text-align: center;
-    padding: 35px;
-    background: #10140f;
-    color: #858b7d;
+    color: #85858a;
     font-size: 12px;
-    border-top: 1px solid #424b37;
+    line-height: 2;
 }
+
+footer strong { color: var(--gold); }
 
 @media(max-width: 700px) {
     header {
         flex-direction: column;
+        align-items: flex-start;
     }
 
-    nav a {
-        margin: 7px;
-        display: inline-block;
-    }
+    nav { gap: 15px; }
+
+    .hero { padding: 80px 7%; }
+
+    section { padding: 60px 7%; }
 }
 </style>
 </head>
@@ -166,7 +208,9 @@ footer {
 <body>
 
 <header>
-    <div class="logo">1ST BN <span>| 5TH MARINES</span></div>
+    <div class="logo">
+        1ST BN <span>| 5TH MARINES</span>
+    </div>
 
     <nav>
         <a href="#home">Home</a>
@@ -177,28 +221,35 @@ footer {
     </nav>
 </header>
 
+<main>
+
 <div class="hero" id="home">
     <small>UNITED STATES MARINE CORPS • ROBLOX UNIT</small>
 
-    <h1>1ST BATTALION<br>5TH MARINES</h1>
+    <h1>
+        FIRST BATTALION<br>
+        <span>FIFTH MARINES</span>
+    </h1>
 
     <p>
         Welcome to the official website of 1st Battalion,
-        5th Marines. Explore our organization, personnel,
-        leadership, and recruitment information.
+        5th Marines. Explore our battalion organization,
+        leadership, personnel, and community.
     </p>
 
-    <a href="#about" class="button">EXPLORE THE BATTALION →</a>
+    <a href="#about" class="button">
+        EXPLORE THE BATTALION →
+    </a>
 </div>
 
 <section id="about">
     <h2 class="section-title">ABOUT THE BATTALION</h2>
 
     <p class="section-description">
-        1st Battalion, 5th Marines is a Roblox-based military
-        roleplay unit inspired by the United States Marine Corps.
-        Our community focuses on teamwork, leadership,
-        discipline, and organized operations.
+        1st Battalion, 5th Marines is a Roblox-based
+        military roleplay unit inspired by the United
+        States Marine Corps. Our community emphasizes
+        leadership, teamwork, discipline, and professionalism.
     </p>
 </section>
 
@@ -206,13 +257,13 @@ footer {
     <h2 class="section-title">BATTALION ORGANIZATION</h2>
 
     <p class="section-description">
-        Explore the different elements that make up our battalion.
+        Explore the organizational structure of the battalion.
     </p>
 
     <div class="cards">
         <div class="card">
             <h3>Headquarters</h3>
-            <p>Battalion leadership, administration, and staff.</p>
+            <p>Battalion command, administration, and staff sections.</p>
         </div>
 
         <div class="card">
@@ -245,19 +296,23 @@ footer {
     <h2 class="section-title">JOIN THE BATTALION</h2>
 
     <p class="section-description">
-        Interested in becoming part of 1st Battalion,
-        5th Marines? Recruitment information and
-        application instructions will be available here.
+        Interested in joining 1st Battalion, 5th Marines?
+        Recruitment information and application instructions
+        will be available here.
     </p>
 
-    <a href="#" class="button">APPLICATIONS COMING SOON</a>
+    <a href="#" class="button">
+        APPLICATIONS COMING SOON
+    </a>
 </section>
 
+</main>
+
 <footer>
-    1ST BATTALION, 5TH MARINES
-    <br><br>
-    ROBLOX MILITARY ROLEPLAY UNIT
-    <br><br>
+    <strong>1ST BATTALION, 5TH MARINES</strong>
+    <br>
+    UNITED STATES MARINE CORPS • ROBLOX MILITARY UNIT
+    <br>
     © 2026 1/5 MARINES
 </footer>
 
