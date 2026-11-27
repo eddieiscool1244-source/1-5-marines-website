@@ -1,1 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1st Battalion, 5th Marines</title>
 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111510;
+    color: #e8e8df;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #1b211a;
+    padding: 25px 8%;
+    border-bottom: 1px solid #424b37;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #a8ad78;
+}
+
+nav a {
+    color: #d1d1c8;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #b4bd82;
+}
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 10%;
+    background: linear-gradient(90deg, #111810, #283124);
+    border-bottom: 1px solid #424b37;
+}
+
+.hero small {
+    color: #b2bd84;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    max-width: 750px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #b8bdb1;
+    max-width: 550px;
+    line-height: 1.8;
+}
+
+.button {
+    display: inline-block;
+    background: #7b8757;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    margin-top: 30px;
+    width: fit-content;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #aeb3a7;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #1d241c;
+    border: 1px solid #424b37;
+    padding: 30px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    border-color: #9ba875;
+    transform: translateY(-3px);
+}
+
+.card h3 {
+    color: #c2ca9b;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aeb3a7;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.news {
+    background: #1b211a;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: #10140f;
+    color: #858b7d;
+    font-size: 12px;
+    border-top: 1px solid #424b37;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">1ST BN <span>| 5TH MARINES</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#organization">Organization</a>
+        <a href="#personnel">Personnel</a>
+        <a href="#recruitment">Enlistment</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <small>UNITED STATES MARINE CORPS • ROBLOX UNIT</small>
+
+    <h1>1ST BATTALION<br>5TH MARINES</h1>
+
+    <p>
+        Welcome to the official website of 1st Battalion,
+        5th Marines. Explore our organization, personnel,
+        leadership, and recruitment information.
+    </p>
+
+    <a href="#about" class="button">EXPLORE THE BATTALION →</a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">ABOUT THE BATTALION</h2>
+
+    <p class="section-description">
+        1st Battalion, 5th Marines is a Roblox-based military
+        roleplay unit inspired by the United States Marine Corps.
+        Our community focuses on teamwork, leadership,
+        discipline, and organized operations.
+    </p>
+</section>
+
+<section id="organization">
+    <h2 class="section-title">BATTALION ORGANIZATION</h2>
+
+    <p class="section-description">
+        Explore the different elements that make up our battalion.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Headquarters</h3>
+            <p>Battalion leadership, administration, and staff.</p>
+        </div>
+
+        <div class="card">
+            <h3>Alpha Company</h3>
+            <p>Rifle company organization and personnel.</p>
+        </div>
+
+        <div class="card">
+            <h3>Bravo Company</h3>
+            <p>Rifle company organization and personnel.</p>
+        </div>
+
+        <div class="card">
+            <h3>Weapons Company</h3>
+            <p>Weapons company organization and personnel.</p>
+        </div>
+    </div>
+</section>
+
+<section id="personnel" class="news">
+    <h2 class="section-title">PERSONNEL & LEADERSHIP</h2>
+
+    <p class="section-description">
+        Information regarding battalion leadership,
+        staff positions, ranks, and assigned personnel.
+    </p>
+</section>
+
+<section id="recruitment">
+    <h2 class="section-title">JOIN THE BATTALION</h2>
+
+    <p class="section-description">
+        Interested in becoming part of 1st Battalion,
+        5th Marines? Recruitment information and
+        application instructions will be available here.
+    </p>
+
+    <a href="#" class="button">APPLICATIONS COMING SOON</a>
+</section>
+
+<footer>
+    1ST BATTALION, 5TH MARINES
+    <br><br>
+    ROBLOX MILITARY ROLEPLAY UNIT
+    <br><br>
+    © 2026 1/5 MARINES
+</footer>
+
+</body>
+</html>
