@@ -207,7 +207,106 @@ section {
     background: var(--panel);
 }
 .gold-text { color: var(--gold); }
+/* PERSONNEL LEADERSHIP CHART */
 
+.leadership-chart {
+    margin-top: 45px;
+    overflow-x: auto;
+    padding: 20px 10px 35px;
+}
+
+.leadership-tree {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 850px;
+}
+
+.leadership-card {
+    background: #1b1b1e;
+    border: 1px solid #38383b;
+    border-top: 4px solid var(--red);
+    padding: 25px;
+    width: 260px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 8px 24px rgba(0,0,0,.25);
+}
+
+.leadership-card.command {
+    border-top-color: var(--gold);
+}
+
+.leadership-card h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.leadership-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.rank-insignia {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #444;
+    background: #121214;
+    color: var(--gold);
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.rank-name {
+    color: var(--white);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.chart-line {
+    width: 2px;
+    height: 40px;
+    background: var(--gold);
+}
+
+.leadership-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+.staff-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 0;
+}
+
+.staff-row .leadership-card {
+    width: 220px;
+}
+
+.staff-branch {
+    width: 2px;
+    height: 35px;
+    background: var(--gold);
+}
+
+@media (max-width: 700px) {
+    .leadership-chart {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+}
 footer {
     background: #101012;
     padding: 40px 10%;
@@ -324,13 +423,175 @@ footer strong { color: var(--gold); }
 </section>
 
 <section id="personnel" class="news">
+
     <h2 class="section-title">PERSONNEL & LEADERSHIP</h2>
 
-    <img
-        class="personnel-image"
-        src="https://media.discordapp.net/attachments/1574914888919285901/1575915216083099850/wzfqwzn.png?ex=6b0b04ea&is=6b09b36a&hm=5ab094c886a24a3c74cda84801e56356fa8aa3cf26b1628703720005790e8c0c&format=webp&quality=lossless&width=1280&height=1075"
-        alt="1st Battalion, 5th Marines personnel and leadership chart"
-    >
+    <p class="section-description">
+        Battalion leadership and staff organization.
+    </p>
+
+    <div class="leadership-chart">
+
+        <div class="leadership-tree">
+
+            <!-- I MEF COMMANDING GENERAL -->
+
+            <div class="leadership-card command">
+
+                <div class="rank-insignia">LTGEN</div>
+
+                <div class="rank-name">
+                    Lieutenant General
+                </div>
+
+                <h3>M. Ross</h3>
+
+                <p>
+                    Commanding General<br>
+                    I Marine Expeditionary Force
+                </p>
+
+            </div>
+
+            <div class="chart-line"></div>
+
+            <!-- BATTALION COMMANDER -->
+
+            <div class="leadership-card command">
+
+                <div class="rank-insignia">LTCOL</div>
+
+                <div class="rank-name">
+                    Lieutenant Colonel
+                </div>
+
+                <h3>E. Cole</h3>
+
+                <p>
+                    Commanding Officer<br>
+                    1st Battalion, 5th Marines
+                </p>
+
+            </div>
+
+            <div class="chart-line"></div>
+
+            <!-- XO AND SERGEANT MAJOR -->
+
+            <div class="leadership-row">
+
+                <div class="leadership-card">
+
+                    <div class="rank-insignia">MAJ</div>
+
+                    <div class="rank-name">
+                        Major
+                    </div>
+
+                    <h3>N/A</h3>
+
+                    <p>
+                        Executive Officer<br>
+                        1st Battalion, 5th Marines
+                    </p>
+
+                </div>
+
+                <div class="leadership-card">
+
+                    <div class="rank-insignia">SgtMaj</div>
+
+                    <div class="rank-name">
+                        Sergeant Major
+                    </div>
+
+                    <h3>M. Miller</h3>
+
+                    <p>
+                        Sergeant Major<br>
+                        1st Battalion, 5th Marines
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- STAFF BELOW XO -->
+
+            <div class="staff-branch"></div>
+
+            <div class="staff-row">
+
+                <div class="leadership-card">
+
+                    <div class="rank-insignia">CAPT</div>
+
+                    <div class="rank-name">
+                        Captain
+                    </div>
+
+                    <h3>N/A</h3>
+
+                    <p>
+                        S-1 Officer in Charge
+                    </p>
+
+                </div>
+
+                <div class="leadership-card">
+
+                    <div class="rank-insignia">MAJ</div>
+
+                    <div class="rank-name">
+                        Major
+                    </div>
+
+                    <h3>N/A</h3>
+
+                    <p>
+                        S-3 Officer in Charge
+                    </p>
+
+                </div>
+
+                <div class="leadership-card">
+
+                    <div class="rank-insignia">CAPT</div>
+
+                    <div class="rank-name">
+                        Captain
+                    </div>
+
+                    <h3>N/A</h3>
+
+                    <p>
+                        S-4 Officer in Charge
+                    </p>
+
+                </div>
+
+                <div class="leadership-card">
+
+                    <div class="rank-insignia">CAPT</div>
+
+                    <div class="rank-name">
+                        Captain
+                    </div>
+
+                    <h3>N/A</h3>
+
+                    <p>
+                        S-6 Officer in Charge
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
 <section id="recruitment">
