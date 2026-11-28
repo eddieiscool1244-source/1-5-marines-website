@@ -335,6 +335,56 @@ footer strong { color: var(--gold); }
 
     section { padding: 60px 7%; }
 }
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* General entrance animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hero entrance */
+.hero {
+    animation: fadeUp 1s ease forwards;
+}
+
+/* Section animations */
+section {
+    animation: fadeUp 0.8s ease both;
+}
+
+/* Organization and leadership cards */
+.organization-card,
+.leadership-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.organization-card:hover,
+.leadership-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
 </style>
 </head>
 
@@ -444,7 +494,7 @@ footer strong { color: var(--gold); }
             <div class="leadership-card command">
 
                 <div class="rank-insignia">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/1st_Battalion%2C_5h_Marines_Logo.png" alt="1/5 Marines Logo">
+    <img src="https://media.discordapp.net/attachments/1574914888919285901/1576047210779377725/250px-IMEFlogo_28229.png?ex=6b0b7fd8&is=6b0a2e58&hm=768d123052bcdfd85e64a6fb6d4d648355936199bafe98bf1dbbea013b9cb5d8&format=webp&quality=lossless" alt="1/5 Marines Logo">
 </div>
 
                 <div class="rank-name">
